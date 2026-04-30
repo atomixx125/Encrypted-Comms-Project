@@ -18,6 +18,11 @@ The system includes three main components:
 It can be changed such that you can communicate between different hosts on the same network, but for demonstration purposes, use on a local host address (127.0.0.1), and use any ephemeral port (ports with a very high "range" like 5555).
 
 ---
+## Project Motivations
+
+Cryptography plays a highly important role in cybersecurity. I thought that making an application that of 4 parties, A, B, C, and D. Let us say that A and B are two people who wish to communicate with each other, i.e, clients. There are two other parties; C and D. C is the server who serves the communications between A and B, and D is an attacker who wishes to eavesdrop on the communications between A and B. I believe that this would be a good demonstration of the importance of cryptography and cryptographic principles “in action”. 
+
+---
 
 ## Project Goals
 
