@@ -1,5 +1,9 @@
 # Encrypted Chat Project
 
+## Author
+Yeshua Zayas
+ITEC 312
+
 ## Overview
 
 This project is an educational encrypted chat system built in Python. It demonstrates:
@@ -241,5 +245,3 @@ I have used Grok and Claude to help me develop this program. I used them to help
 
 ---
 
-## Author
-Yeshua Zayas
