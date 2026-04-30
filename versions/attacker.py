@@ -1,7 +1,7 @@
 import socket
 import time
 
-print("🔴 ATTACKER MODE ACTIVATED - Eavesdropping on port 5555")
+print("ATTACKER MODE ACTIVATED - Eavesdropping on port 5555")
 print("This script can ONLY see encrypted messages (gibberish).")
 print("Legit users see cleartext.\n")
 
