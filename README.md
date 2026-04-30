@@ -15,10 +15,6 @@ The system includes three main components:
 - `client.py` — the graphical chat client
 - `attacker.py` — a network eavesdropper that shows ciphertext interception
 
-- I used LLMs; specifically Grok and Claude to help in completing this project. 
-It uses socket programming for the "network side"; and TCP communication. 
-It can be changed such that you can communicate between different hosts on the same network, but for demonstration purposes, use on a local host address (127.0.0.1), and use any ephemeral port (ports with a very high "range" like 5555). 
-
 ---
 
 ## Project Goals
@@ -222,6 +218,12 @@ Steps to run the full system:
 - In real-world applications, use standard libraries and key exchange protocols like TLS.
 
 ---
+## Usage of Generative AI
+- I used LLMs; specifically Grok and Claude to help in completing this project. 
+It uses socket programming for the "network side"; and TCP communication. 
+It can be changed such that you can communicate between different hosts on the same network, but for demonstration purposes, use on a local host address (127.0.0.1), and use any ephemeral port (ports with a very high "range" like 5555).
+
+--- 
 
 ## Further Reading
 
