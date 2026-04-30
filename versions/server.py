@@ -323,7 +323,7 @@ class ChatServer:
         # Anyone can become admin by knowing the password "secret"
         if cmd == "admin" and len(parts) > 1 and parts[1] == "secret":
             self.admins.add(client)  # Grant admin status
-            client.send("🔑 Admin privileges granted!".encode('utf-8'))
+            client.send("Admin privileges granted!".encode('utf-8'))
             self.log_message(f"ADMIN LOGIN: {sender_nick}")
             return
 
