@@ -1,8 +1,9 @@
 # Encrypted Chat Project
 
 ## Author
-Yeshua Zayas
-ITEC 312
+**Yeshua Zayas**
+## Class
+**ITEC 312**
 
 ## Overview
 
