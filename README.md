@@ -221,7 +221,7 @@ Steps to run the full system:
 
 ---
 ## Usage of Generative AI
-- I have used Grok and Claude to help me develop this program. I used them to help me understand my code, write my code, and help me understand how my code works, as I have no prior knowledge of network programming using socket and threading as modules in python. 
+I have used Grok and Claude to help me develop this program. I used them to help me understand my code, write my code, and help me understand and document how my code works, as I have no prior knowledge of network programming using socket and threading as modules in python. I also used them to help me implement the encryption methods.
 
 --- 
 
